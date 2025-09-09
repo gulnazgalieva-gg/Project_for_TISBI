@@ -12,7 +12,23 @@
   --adp-font-family: 'Open Sans', sans-serif;
   --header-height: 96px;
 }
+.main {
+  position: relative;
+}
 
+.main-blur {
+  filter: blur(12px);
+}
+
+.main-blur::before {
+  content: '';
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  background-color: rgba(126, 124, 124, 0.4);
+}
 body {
   margin: 0;
   padding: 0;
@@ -890,24 +906,6 @@ option {
     gap: 16px;
     margin-bottom: 16px;
   }
-}
-
-.main {
-  position: relative;
-}
-
-.main-blur {
-  filter: blur(12px);
-}
-
-.main-blur::before {
-  content: '';
-  top: 0;
-  right: 0;
-  left: 0;
-  bottom: 0;
-  position: absolute;
-  background-color: rgba(126, 124, 124, 0.4);
 }
 
 select {
