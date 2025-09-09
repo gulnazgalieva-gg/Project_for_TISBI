@@ -29,12 +29,6 @@ main .air-datepicker {
         --adp-day-cell-height: 48px;
         --adp-width: 382px;
     }
-
-    .air-datepicker-body--day-names,
-    .air-datepicker-body--cells {
-        margin-left: auto;
-        margin-right: auto;
-    }
 }
 .air-datepicker-nav {
     background-color: var(--main-color);
